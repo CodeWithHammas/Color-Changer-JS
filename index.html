@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+
+    <main class="h-screen flex flex-col justify-center items-center gap-3">
+        <div id="contentContainer" class="max-w-xl min-h-[240px] bg-gray-200 rounded-xl text-center flex justify-center items-center">
+            <p id="contentText">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Maiores, dolores consequatur illo et, officia
+                adipisci obcaecati aliquam vero at rem deleniti ipsa reprehenderit enim aperiam explicabo natus eaque
+                sunt iure.</p>
+        </div>
+        <div class="flex flex-col items-center">
+            <h2 class="text-xl font-bold mb-6">Paragraph Colors</h2>
+            <div id="paragraphColors" class="space-x-4">
+                <button class="btn btn-soft btn-error">Red</button>
+                <button class="btn btn-soft btn-success">Green</button>
+                <button class="btn btn-soft btn-info">Blue</button>
+                <button class="btn btn-soft btn-secondary">Pink</button>
+                <button class="btn btn-soft btn-neutral">Black</button>
+            </div>  
+        </div>
+        <div class="flex flex-col items-center">
+            <h2 class="text-xl font-bold mb-6">Background Colors</h2>
+            <div id="backgroundColors" class="space-x-4">
+                <button class="btn btn-error">Red</button>
+                <button class="btn btn-success">Green</button>
+                <button class="btn btn-info">Blue</button>
+                <button class="btn btn-secondary">Pink</button>
+                <button class="btn btn-neutral">Black</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
